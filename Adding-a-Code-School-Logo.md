@@ -19,4 +19,4 @@ Existing examples: code school logos at https://operationcode.org/code_schools
 * Grant public read access to the image file.
 
 ## Admin Dashboard
-Enter the S3 image URL for the Code School's `Logo' field in the Admin Dashboard
+Enter the S3 image URL for the Code School's `Logo` field in the Admin Dashboard
